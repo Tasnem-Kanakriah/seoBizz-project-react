@@ -1,0 +1,113 @@
+/* Get A Quote */ 
+section #get_aquote {
+    justify-content: center;
+}
+
+section #get_aquote form {
+    display: grid;
+    gap: 0 30px;
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas:
+        "name email"
+        "phone url"
+        "textarea textarea"
+        "button button"
+        "h3 h3";
+}
+
+section #get_aquote .get_aquote input,
+section #get_aquote .get_aquote textarea,
+section #get_aquote .get_aquote button {
+    padding: 12px 32px;
+    margin: 16px 0;
+    border: solid 2px #546182;
+    border-radius: 4px;
+}
+
+section #get_aquote .get_aquote input {
+    width: 350px;
+    height: 65px;
+}
+
+section #get_aquote .get_aquote input[type='text'] {
+    grid-area: name;
+}
+
+section #get_aquote .get_aquote input[type='email'] {
+    grid-area: email;
+}
+
+section #get_aquote .get_aquote input[type='tel'] {
+    grid-area: phone;
+}
+
+section #get_aquote .get_aquote input[type='url'] {
+    grid-area: url;
+}
+
+section #get_aquote .get_aquote textarea {
+    grid-area: textarea;
+}
+
+section #get_aquote .get_aquote button {
+    grid-area: button;
+}
+
+section #get_aquote .get_aquote h3 {
+    grid-area: h3;
+}
+
+section #get_aquote .get_aquote input::placeholder,
+section #get_aquote .get_aquote textarea {
+    font-size: 16px;
+    font-weight: 400;
+    color: rgb(84, 97, 130);
+}
+
+section #get_aquote .get_aquote textarea,
+section #get_aquote .get_aquote button {
+    width: 100%;
+}
+
+section #get_aquote .get_aquote button {
+    border-color: var(--blue-color);
+    background-color: var(--white-color);
+    color: var(--blue-color);
+    font-size: 22px;
+    letter-spacing: 1px;
+    line-height: 40px;
+    font-weight: 500;
+    padding: 10px 15px;
+}
+
+section #get_aquote .get_aquote button:hover,
+section #contact .contact button:hover {
+    background-color: var(--blue-color);
+    color: var(--white-color);
+    cursor: pointer;
+}
+
+section #get_aquote .get_aquote input:focus,
+section #get_aquote .get_aquote textarea:focus {
+    outline: solid 2px var(--yellow-color);
+    border: none;
+    border-radius: 2px;
+}
+
+section #get_aquote .get_aquote h3 {
+    text-align: center;
+    font-size: 19px;
+    font-weight: 700;
+    color: var(--blue-color);
+    margin-top: 24px;
+}
+
+section #get_aquote .get_aquote h3 i {
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 400;
+    cursor: pointer;
+    margin: 0 4px;
+}
+
+/* // Get A Quote */

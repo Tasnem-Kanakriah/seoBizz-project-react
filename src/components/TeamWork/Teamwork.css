@@ -1,0 +1,39 @@
+/* Teamwork */
+section #teamwork {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin-top: 60px;
+}
+section #teamwork .personal_card {
+  text-align: center;
+  border-radius: 10px 10px 4px 5px;
+}
+section #teamwork .personal_card:hover {
+  box-shadow: 0 0 8px 1px #00000027;
+  cursor: pointer;
+  transition: all 300ms;
+}
+section #teamwork .personal_card:hover h3 {
+  color: var(--blue-color);
+  transition: all 500ms;
+}
+section #teamwork .personal_card img {
+  width: 100%;
+  margin-bottom: 45px;
+}
+section #teamwork .personal_card h3 {
+  font-size: 30px;
+  font-weight: 700;
+}
+section #teamwork .personal_card span {
+  font-size: 16px;
+  font-weight: 300;
+  display: block;
+  color: rgb(50, 50, 92);
+  margin-block: 20px 40px;
+}
+section#ourTeam_section p {
+    text-align: center;
+}
+/* // Teamwork */

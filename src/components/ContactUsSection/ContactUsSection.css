@@ -1,0 +1,32 @@
+/* Contact Us */
+section:last-of-type {
+  background-color: #fcfcfc;
+}
+section #contact .contact {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+section #contact .contact h3 {
+  font-size: 29px;
+  font-weight: 700;
+  color: #323232;
+}
+section #contact .contact h4 {
+  font-size: 18px;
+  line-height: 35px;
+  font-weight: 400;
+  color: #2a2a2a;
+}
+section #contact .contact button {
+  width: fit-content;
+  font-weight: 600;
+  padding: 10px 15px;
+  font-size: 18px;
+  color: var(--blue-color);
+  border: solid 2px;
+  background-color: transparent;
+  border-radius: 5px;
+}
+/* // Contact Us */

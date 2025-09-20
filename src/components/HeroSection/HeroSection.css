@@ -1,0 +1,28 @@
+/* header */
+header {
+    padding: 190px 0 125px;
+    background-color: var(--blue-color);
+}
+
+header #header {
+    align-items: center;
+    color: var(--white-color);
+}
+
+header #header h1 {
+    font-size: 40px;
+    font-weight: 800;
+    line-height: 70px;
+}
+
+header #header .test::after {
+    content: "";
+    border-right: 6px solid var(--white-color);
+    padding-right: 6px;
+}
+
+.typed-cursor {
+    display: none;
+}
+
+/* // header */

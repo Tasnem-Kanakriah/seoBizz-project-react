@@ -1,0 +1,19 @@
+/* Slider */
+#slider {
+  padding: 0 10px;
+  overflow: hidden;
+}
+#slider .slider {
+  display: flex;
+  gap: 110px;
+  animation: slider 8s infinite 1s forwards;
+}
+@keyframes slider {
+  30% {
+    translate: -240px;
+  }
+  60% {
+    translate: -550px;
+  }
+}
+/* // Slider */

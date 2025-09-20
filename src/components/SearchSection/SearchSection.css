@@ -1,0 +1,30 @@
+/* Search Engin */
+section #search_engin.container {
+  gap: 34px;
+  align-items: center;
+}
+section #search_engin img {
+  width: 445px;
+  height: 350px;
+}
+section #search_engin h2 {
+  text-align: left ;
+}
+section #search_engin h2::after {
+  margin-left: 0;
+  margin-bottom: 20px;
+}
+section #search_engin button {
+  color: var(--blue-color);
+  border: solid 1px;
+  font-size: 15px;
+  padding: 10px 15px;
+  margin-top: 30px;
+  background-color: var(--white-color);
+}
+section #search_engin button:hover {
+  background-color: var(--blue-color);
+  color: var(--white-color);
+  cursor: pointer;
+}
+/* // Search Engin */

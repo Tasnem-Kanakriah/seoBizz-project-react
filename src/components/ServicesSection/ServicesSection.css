@@ -1,0 +1,32 @@
+/* Our Services */
+main {
+  padding-block: 80px;
+}
+main .container {
+  flex-direction: column;
+  align-items: center;
+}
+main .services {
+  display: flex;
+  justify-content: center;
+}
+main .services .service_card {
+  text-align: center;
+  width: 380px;
+  padding-inline: 40px;
+}
+main .services .service_card h3 {
+  font-size: 30px;
+  color: rgb(50, 50, 92);
+  margin-block: 48px 30px;
+  font-weight: 700;
+}
+p {
+  line-height: 35px;
+  font-size: 18px;
+  font-weight: 400;
+  letter-spacing: 1px;
+  font-family: "Work Sans", sans-serif;
+  color: rgb(42, 42, 42);
+}
+/* // Our Services */

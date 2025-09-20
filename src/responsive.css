@@ -1,0 +1,245 @@
+@media (max-width: 1200px) {
+    .container {
+        width: 920px;
+    }
+
+    main .services {
+        flex-wrap: wrap;
+        gap: 40px 80px;
+    }
+
+    main .services .service_card {
+        padding-inline: 0 !important;
+        width: 45%;
+    }
+
+    section #search_engin img {
+        width: 370px !important; 
+        height: 290px !important; 
+    }
+
+    section #case_studies img {
+        width: 290px !important;
+        height: 225px !important;
+    }
+
+    section #pricing_plans {
+        flex-wrap: wrap;
+        gap: 30px;
+        justify-content: center;
+    }
+
+    section #teamwork {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 991px) {
+    nav #navbar {
+        height: 76px;
+    }
+
+    .container {
+        width: 74%;
+    }
+
+    header #header img {
+        width: 310px;
+        height: 200px;
+        margin-left: 20px;
+    }
+
+    nav #navbar #menu-bar {
+        display: flex;
+    }
+
+    nav #navbar ul {
+        display: none;
+    }
+
+    main .services {
+        gap: 40px;
+    }
+
+    main .services .service_card {
+        width: 88%;
+    }
+
+    section #search_engin.container {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    section #search_engin img {
+        width: 480px ;
+        height: 390px ;
+    }
+
+    section #case_studies {
+        grid-template-columns: repeat(2, 1fr) !important;
+    }
+
+    section #case_studies img {
+        width: 100% !important;
+        height: 100% !important;
+    }
+
+    section #pricing_plans .plan_card {
+        width: 300px;
+    }
+
+    section #teamwork {
+        grid-template-columns: repeat(3, 1fr) !important;
+        gap: 10px !important;
+    }
+
+    section #testimonial .testimonial {
+        padding: 0;
+        flex-direction: column;
+        align-items: center !important;
+        gap: 120px !important;
+    }
+
+    section #testimonial .circle_slide {
+        display: none;
+    }
+
+    section #contact .contact {
+        display: grid !important;
+        grid-template-columns: 1fr 1fr !important;
+        row-gap: 40px !important;
+    }
+
+    nav #navbar #navigation_mobile {
+        width: 70%;
+        padding: 10px 20px 20px;
+        position: absolute;
+        top: 76px;
+        left: 50%;
+        translate: -50%;
+        text-align: center;
+        background-color: #344685d8;
+    }
+
+    nav #navbar #navigation_mobile li:last-of-type {
+        width: 196px;
+        margin: 0 auto;
+    }
+
+    .is-block {
+        display: block !important;
+    }
+
+    .is-hidden {
+        display: none !important;
+    }
+}
+
+@media (max-width: 885px) {
+    section #teamwork {
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 20px !important;
+    }
+}
+
+@media (max-width: 851px) {
+    section #pricing_plans .plan_card {
+        width: 350px;
+    }
+
+    footer .container {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    footer .container h3 {
+        text-align: center;
+    }
+}
+
+@media (max-width: 767px) {
+    header {
+        padding-block: 150px 80px;
+    }
+
+    header #header {
+        flex-direction: column;
+    }
+
+    header #header img {
+        width: 510px;
+        height: 315px;
+        margin: 30px 0 0;
+    }
+
+    header #header div {
+        width: 100%;
+    }
+
+    section #get_aquote form {
+        grid-template-columns: 1fr !important;
+        grid-template-areas:
+            "name"
+            "email"
+            "phone"
+            "url"
+            "textarea"
+            "button"
+            "h3" !important;
+        width: 100% !important;
+    }
+
+    section #get_aquote .get_aquote input {
+        width: 100% !important;
+    }
+
+}
+
+@media (max-width: 575px) {
+    header #header img {
+        display: none;
+    }
+
+    section #search_engin img {
+        width: 100% !important;
+        height: 30% !important;
+    }
+
+    section #case_studies {
+        grid-template-columns: 1fr !important;
+    }
+
+    section #teamwork {
+        grid-template-columns: 1fr !important;
+    }
+
+    section #contact .contact {
+        grid-template-columns: 1fr !important;
+    }
+}
+
+@media (max-width: 460px) {
+    h2 {
+        width: 90%;
+        margin: 0 auto;
+    }
+
+    main .services .service_card {
+        width: 90% !important;
+    }
+
+    section #search_engin h2 {
+        margin-left: 0;
+    }
+section #testimonial .testimonial {
+    padding: 0 !important;
+}
+    section #testimonial .testimonial .testimonial_card .cloud {
+        width: 100% !important;
+        padding: 20px !important;
+    }
+
+    nav #navbar #navigation_mobile li:last-of-type {
+        width: 90% !;
+    }
+}

@@ -1,0 +1,156 @@
+/* Pricing Plans */
+section #pricing_plans .plan_card {
+  width: 350px;
+  cursor: pointer;
+  text-align: center;
+}
+section #pricing_plans .plan_card .rectangle {
+  height: 270px;
+  position: relative;
+  padding-top: 40px;
+  text-align: center;
+}
+section #pricing_plans .plan_card:nth-of-type(1),
+section #pricing_plans .plan_card:nth-of-type(1) button {
+  border: solid 2px var(--yellow-color);
+}
+section #pricing_plans .plan_card:nth-of-type(2),
+section #pricing_plans .plan_card:nth-of-type(2) button {
+  border: solid 2px var(--blue-color);
+}
+section #pricing_plans .plan_card:nth-of-type(3),
+section #pricing_plans .plan_card:nth-of-type(3) button {
+  border: solid 2px var(--green-color);
+}
+section #pricing_plans .plan_card:nth-of-type(1) .rectangle,
+section #pricing_plans .plan_card:nth-of-type(1):hover .circle,
+section #pricing_plans .plan_card:nth-of-type(1):hover button,
+section #testimonial .testimonial .testimonial_card:nth-of-type(1) .cloud,
+section
+  #testimonial
+  .testimonial
+  .testimonial_card:nth-of-type(1)
+  .cloud::before {
+  background-color: var(--yellow-color);
+  transition: all 500ms;
+}
+section #pricing_plans .plan_card:nth-of-type(2) .rectangle,
+section #pricing_plans .plan_card:nth-of-type(2):hover .circle,
+section #pricing_plans .plan_card:nth-of-type(2):hover button,
+section #testimonial .testimonial .testimonial_card:nth-of-type(2) .cloud,
+section
+  #testimonial
+  .testimonial
+  .testimonial_card:nth-of-type(2)
+  .cloud::before {
+  background-color: var(--blue-color);
+  transition: all 500ms;
+}
+section #pricing_plans .plan_card:nth-of-type(3) .rectangle,
+section #pricing_plans .plan_card:nth-of-type(3):hover .circle,
+section #pricing_plans .plan_card:nth-of-type(3):hover button,
+section #testimonial .testimonial .testimonial_card:nth-of-type(3) .cloud,
+section
+  #testimonial
+  .testimonial
+  .testimonial_card:nth-of-type(3)
+  .cloud::before {
+  background-color: var(--green-color);
+  transition: all 500ms;
+}
+section #testimonial .testimonial .testimonial_card:nth-of-type(4) .cloud,
+section
+  #testimonial
+  .testimonial
+  .testimonial_card:nth-of-type(4)
+  .cloud::before {
+  background-color: var(--red-color);
+}
+section #pricing_plans .plan_card:hover button,
+section #pricing_plans .plan_card:hover .circle {
+  color: var(--white-color);
+}
+section #pricing_plans .plan_card:nth-of-type(1) ul li i {
+  color: var(--yellow-color);
+}
+section #pricing_plans .plan_card:nth-of-type(2) ul li i {
+  color: var(--blue-color);
+}
+section #pricing_plans .plan_card:nth-of-type(3) ul li i {
+  color: var(--green-color);
+}
+section #pricing_plans .plan_card .rectangle::before,
+section #pricing_plans .plan_card .rectangle::after {
+  content: "";
+  position: absolute;
+  background-color: var(--white-color);
+  border-radius: 50%;
+  width: 200px;
+  height: 200px;
+}
+section #pricing_plans .plan_card .rectangle::before {
+  left: 0;
+  top: 180px;
+}
+section #pricing_plans .plan_card .rectangle::after {
+  right: -30px;
+  top: 140px;
+}
+section #pricing_plans .plan_card .rectangle h3 {
+  font-size: 30px;
+  font-weight: 600;
+  color: var(--white-color);
+}
+section #pricing_plans .plan_card .rectangle .circle {
+  width: 140px;
+  height: 140px;
+  background-color: var(--white-color);
+  border-radius: 50%;
+  position: relative;
+  z-index: 1;
+  left: 50%;
+  top: 40px;
+  translate: -50%;
+  outline: solid 8px #b2b2b2a2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+section #pricing_plans .plan_card .rectangle .circle b {
+  font-size: 35px;
+  font-weight: 600;
+  line-height: 50px;
+}
+section #pricing_plans .plan_card .rectangle .circle small {
+  font-size: 16px;
+}
+section #pricing_plans .plan_card ul {
+  position: relative;
+  margin-top: 20px;
+  list-style-type: none;
+}
+section #pricing_plans .plan_card ul li {
+  padding: 7px 0 7px 30px;
+  font-weight: 600;
+  display: flex;
+  gap: 10px;
+}
+section #pricing_plans .plan_card ul li i {
+  font-size: 20px;
+}
+.fa-xmark {
+  color: #707070 !important;
+  font-size: 12px !important;
+  font-weight: 700 !important;
+  margin-left: 32px !important;
+}
+section #pricing_plans .plan_card button {
+  font-size: 22px;
+  font-weight: 700;
+  color: rgb(112, 112, 112);
+  background-color: transparent;
+  padding: 10px 40px;
+  margin-block: 40px 30px;
+}
+/* // Pricing Plans */

@@ -1,0 +1,80 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Catamaran:wght@100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap");
+
+
+:root {
+  --white-color: #fff;
+  --primary-color: #344585;
+  --yellow-color: #fabc05;
+  --blue-color: #6384ff;
+  --green-color: #3baa70;
+  --red-color: #ff734f;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.container {
+  width: 1110px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+}
+
+section {
+  padding-block: 80px;
+}
+
+h2 {
+  text-align: center;
+  font-size: 44px;
+  padding-bottom: 22px;
+  font-weight: 700;
+  line-height: 55px;
+  font-family: "Catamaran", sans-serif;
+}
+h2::after {
+  content: "";
+  display: block;
+  width: 170px;
+  height: 2px;
+  background: var(--blue-color);
+  background: linear-gradient(
+    90deg,
+    rgba(99, 132, 255, 1) 0%,
+    rgba(99, 132, 255, 1) 75%,
+    rgba(255, 255, 255, 1) 75%,
+    rgba(255, 255, 255, 1) 85%,
+    rgba(99, 132, 255, 1) 85%,
+    rgba(99, 132, 255, 1) 100%
+  );
+  margin: 0 auto;
+  margin-block: 22px 40px;
+}
+
+.back_to_top {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: var(--blue-color);
+  font-size: 22px;
+}
+.back_to_top i {
+  color: var(--white-color);
+}
